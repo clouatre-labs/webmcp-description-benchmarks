@@ -12,6 +12,9 @@ on:
   pull_request:
     branches: [main]
     paths:
+      - "REUSE.toml"
+      - ".reuse/**"
+      - ".github/**"
       - "docs/**"
       - "results/**"
       - "scripts/**"
