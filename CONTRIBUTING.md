@@ -71,3 +71,7 @@ found, open an issue describing the discrepancy and the expected fix
 
 By contributing, you agree that your contributions are licensed under
 the Apache-2.0 license of this repository.
+
+## Issue and PR templates
+
+GitHub fills in the template when you open an issue or pull request in the browser. From the command line, run `gh repo view --json issueTemplates,pullRequestTemplates` first, because `--body` and `--body-file` apply no template. Templates are inherited from [clouatre-labs/.github](https://github.com/clouatre-labs/.github), so this repo has no copies.
